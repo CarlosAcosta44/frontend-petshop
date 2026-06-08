@@ -33,7 +33,7 @@ export const productService = {
     return data;
   },
 
-  update: async (id: number, product: FormData | Partial<Product>): Promise<Product> => {
+  update: async (id: number, product: FormData | Record<string, any>): Promise<Product> => {
     const { data } = await api.patch<Product>(`/products/${id}/`, product);
     return data;
   },
