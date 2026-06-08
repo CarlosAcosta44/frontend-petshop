@@ -1,10 +1,10 @@
-# 🐾 PetShop Inventory — Frontend (Next.js 14)
+# PetShop Inventory — Frontend (Next.js 14)
 
 Interfaz de usuario profesional construida con **Next.js 14 (App Router)**, **TypeScript**, **Tailwind CSS v4** y **Shadcn UI**. Conecta con el backend de Django REST Framework para gestionar el inventario, ventas y reportes de la tienda de mascotas.
 
 ---
 
-## 📋 Tabla de Contenidos
+## Tabla de Contenidos
 
 - [Tecnologías Utilizadas](#tecnologías-utilizadas)
 - [Arquitectura del Proyecto](#arquitectura-del-proyecto)
@@ -17,7 +17,7 @@ Interfaz de usuario profesional construida con **Next.js 14 (App Router)**, **Ty
 
 ---
 
-## 🛠 Tecnologías Utilizadas
+## Tecnologías Utilizadas
 
 | Tecnología | Versión | Propósito |
 |---|---|---|
@@ -34,7 +34,7 @@ Interfaz de usuario profesional construida con **Next.js 14 (App Router)**, **Ty
 
 ---
 
-## 🏗 Arquitectura del Proyecto
+## Arquitectura del Proyecto
 
 ```
 frontend-petshop/
@@ -89,7 +89,7 @@ frontend-petshop/
 
 ---
 
-## ✅ Requisitos Previos
+## Requisitos Previos
 
 Antes de instalar, asegúrate de tener:
 
@@ -106,7 +106,7 @@ npm --version
 
 ---
 
-## ⚙️ Instalación y Configuración
+## Instalación y Configuración
 
 ### 1. Clonar el repositorio
 
@@ -121,7 +121,7 @@ cd frontend-petshop
 npm install
 ```
 
-> ⏳ Este proceso puede tardar entre 1 y 3 minutos dependiendo de tu conexión a internet.
+> Este proceso puede tardar entre 1 y 3 minutos dependiendo de tu conexión a internet.
 
 ### 3. Configurar las variables de entorno
 
@@ -140,11 +140,11 @@ NEXT_PUBLIC_API_URL=http://localhost:8000/api
 NEXT_PUBLIC_APP_NAME=PetShop Inventory
 ```
 
-> ⚠️ Si cambiaste el puerto del backend de Django, actualiza esta URL.
+> Si cambiaste el puerto del backend de Django, actualiza esta URL.
 
 ---
 
-## 🔐 Variables de Entorno
+## Variables de Entorno
 
 | Variable | Valor por defecto | Descripción |
 |---|---|---|
@@ -153,7 +153,7 @@ NEXT_PUBLIC_APP_NAME=PetShop Inventory
 
 ---
 
-## 🚀 Ejecutar el Proyecto
+## Ejecutar el Proyecto
 
 ### Modo Desarrollo (recomendado para pruebas)
 
@@ -163,7 +163,7 @@ npm run dev
 
 La aplicación estará disponible en: **http://localhost:3000**
 
-> 💡 En modo desarrollo, los cambios en el código se reflejan automáticamente en el navegador sin necesidad de reiniciar.
+> En modo desarrollo, los cambios en el código se reflejan automáticamente en el navegador sin necesidad de reiniciar.
 
 ### Modo Producción
 
@@ -177,21 +177,21 @@ npm start
 
 ---
 
-## 📦 Módulos del Sistema
+## Módulos del Sistema
 
-### 🔑 Autenticación (`/login`)
+### Autenticación (`/login`)
 - Formulario con validación mediante Zod y React Hook Form.
 - Diseño premium con efecto **Glassmorphism** y animaciones de fondo.
 - Conexión con el endpoint JWT del backend.
 - Token almacenado en estado global (Zustand + `localStorage`).
 - Redirección automática si ya existe sesión activa.
 
-### 📊 Dashboard (`/`)
+### Dashboard (`/`)
 - **4 Tarjetas de Estadísticas** con iconos estilo neón (Ingresos, Productos, Ventas, Clientes).
 - **Gráfica de Área** con líneas suaves para los ingresos mensuales (Recharts).
 - **Gráfica de Barras Horizontal** para los productos más vendidos.
 
-### 📦 Inventario (`/products`)
+### Inventario (`/products`)
 - Tabla de productos con paginación (8 items por página).
 - Indicadores visuales de stock:
   - 🟢 Verde: Stock normal.
@@ -200,7 +200,7 @@ npm start
 - Categoría opcional al crear un producto.
 - Menú desplegable por fila para editar o eliminar.
 
-### 🛒 Punto de Venta (`/sales`)
+### Punto de Venta (`/sales`)
 - Vista de 2 columnas: Catálogo (izquierda) + Carrito (derecha).
 - **Búsqueda en tiempo real** de productos por nombre.
 - Solo muestra productos con stock disponible.
@@ -209,14 +209,14 @@ npm start
 - Botón "Confirmar Venta" que registra la venta en el backend y actualiza el stock.
 - Carrito persistido en `localStorage` (sobrevive a recargas de página).
 
-### 📜 Historial de Ventas (`/sales/history`)
+### Historial de Ventas (`/sales/history`)
 - Resumen con Total de Ventas, Ingresos Totales y Venta Promedio.
 - Tabla paginada de todas las ventas registradas.
 - Filas expandibles al hacer clic para ver el detalle completo de los productos vendidos.
 
 ---
 
-## 🌿 Flujo de Git Flow
+## Flujo de Git Flow
 
 Este proyecto sigue la metodología **Git Flow** con commits semánticos.
 
